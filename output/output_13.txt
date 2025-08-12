@@ -1,0 +1,9 @@
+Coffee	Brazilian blend
+Flavor	coconut, nutty, citrus
+Origin	Brazil
+Acidity	low
+solid_weight	170
+liquid_weight	250
+time	60
+grind	coarse
+Temperature	75

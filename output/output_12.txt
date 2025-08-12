@@ -1,0 +1,9 @@
+Coffee	Brazilian blend
+Flavor	nutty, chocolate, caramel
+Origin	Brazil
+Acidity	low
+solid_weight	18
+liquid_weight	200
+time	72
+grind	coarse
+Temperature	70

@@ -1,0 +1,10 @@
+Coffee	Brazilian blend
+Flavor	nutty, floral
+Origin	Brazil
+Date	2022-09-23
+Acidity	low
+solid_weight	250
+liquid_weight	190
+time	55
+grind	coarse
+Temperature	68

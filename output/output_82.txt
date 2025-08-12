@@ -1,0 +1,10 @@
+Coffee	Brazilian blend, Ethiopian Yirgacheffe
+Flavor	 floral, caramel, citrus, nutty, berry, earthy, smoky, spicy
+Origin	 Brazil, Ethiopia
+Date	 2025-08-11
+Acidity	 high
+solid_weight	 18
+liquid_weight	 200
+time	 48
+grind	 coarse
+Temperature	 98

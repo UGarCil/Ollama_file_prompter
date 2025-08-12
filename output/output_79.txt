@@ -1,0 +1,9 @@
+Coffee	Tim Hortons Breakfast Blend
+Flavor	floral, citrus, floral
+Origin	Canada
+Acidity	medium
+solid_weight	18
+liquid_weight	198
+time	52
+grind	fine
+Temperature	68

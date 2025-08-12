@@ -1,0 +1,10 @@
+Coffee	Kenya AA
+Flavor	floral, citrus, caramel
+Origin	Ethiopia
+Date	2025-08-11
+Acidity	medium
+solid_weight	18
+liquid_weight	210
+time	57
+grind	coarse
+Temperature	73

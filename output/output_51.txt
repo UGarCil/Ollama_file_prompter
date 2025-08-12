@@ -1,0 +1,9 @@
+Coffee	Ethiopia Yirgacheffe
+Flavor	floral, citrus, honey
+Origin	Ethiopia
+Acidity	high
+solid_weight	16
+liquid_weight	200
+time	60
+grind	fine
+Temperature	95

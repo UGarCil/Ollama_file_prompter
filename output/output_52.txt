@@ -1,0 +1,10 @@
+Coffee	Brazilian blend
+Flavor	caramel, nutty, floral
+Origin	Brazil
+Date	2025-08-11
+Acidity	high
+solid_weight	180
+liquid_weight	250
+time	60
+grind	coarse
+Temperature	95

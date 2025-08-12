@@ -1,0 +1,9 @@
+Coffee	Brazilian blend, Ethiopian Yirgacheffe, Colombian Huila
+Flavor	Floral, citrus, caramel, chocolate, nutty, earthy, smoky
+Origin	Brazil, Ethiopia, Colombia
+Acidity	low
+solid_weight	220
+liquid_weight	250
+time	60
+grind	fine
+Temperature	75

@@ -1,0 +1,10 @@
+Coffee	Ethiopian Yirgacheffe, Kenya AA
+Flavor	citrus, floral
+Origin	Ethiopia, Kenya
+Date	2025-08-11
+Acidity	high
+solid_weight	16
+liquid_weight	200
+time	45
+grind	fine
+Temperature	98

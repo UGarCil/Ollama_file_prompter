@@ -1,0 +1,4 @@
+Coffee	Tim Hortons Medium Flavor: caramel and nutty Origin: Canada Date: 2025-08-11 Acidity: high solid_weight: 19 liquid_weight: 199 time: 56 grind: med Temperature: 21
+Coffee	Espresso Fine Flavor: berry, floral Origin: Italy Date: 2025-08-11 Acidity: low solid_weight: 16 liquid_weight: 94 time: 53 grind: fine Temperature: 24
+Coffee	Organic Medium Flavor: honey, fruity Origin: Brazil Date: 2025-08-11 Acidity: medium solid_weight: 15 liquid_weight: 193 time: 63 grind: coarse Temperature: 22
+Coffee	Breakfast Blend Fine Flavor: citrus, tea-like Origin: Colombia Date: 2025-08-11 Acidity: high solid_weight: 18 liquid_weight: 200 time: 54 grind: med Temperature: 25

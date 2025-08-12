@@ -1,0 +1,9 @@
+Coffee	Ethiopia Yirgacheffe, Kenya AA
+Flavor	floral, citrus, caramel, chocolate, nutty, earthy, smoky, spicy, fruity, berry, stonefruit, honey, vanilla, tea-like, herbal, molasses, toasted, sweet, bitter
+Origin	Ethiopia, Kenya
+Acidity	high
+solid_weight	18
+liquid_weight	250
+time	60
+grind	fine
+Temperature	93
